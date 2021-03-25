@@ -6,8 +6,8 @@ PlayerLogs is a plugin that allows you to log player events in a log file.
 
 Currently, the only events that get logged are the following:
 
- - Block Breaks
- - Block Places
+ - Server Starts / Stops
+ - Block Places / Breaks
  - Chat
  - Commands
  - Joins
